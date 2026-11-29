@@ -55,33 +55,42 @@ def set_commit_sha_xticks(ax: Axes, df: pd.DataFrame, max_labels: int = 15) -> N
     ax.set_xticklabels(labels, rotation=45, ha='right', fontsize=7)
 
 
+def plot_trend(
+    ax: Axes,
+    df: pd.DataFrame,
+    since: Optional[pd.Timestamp],
+    smoothing: int,
+    style: str,
+    title: str
+) -> None:
+    """Plot the smoothed trend of one benchmark, from `since` on if given."""
+    if len(df) >= smoothing:
+        # smoothed before cutting, a limited graph shows the values of the full one
+        df = df.assign(Smoothed=uniform_filter1d(df['Hours'].values, size=smoothing))
+    if since is not None:
+        df = df[df['Date'] >= since]
+    if 'Smoothed' in df:
+        ax.plot(range(len(df)), df['Smoothed'].values, style, linewidth=2)
+
+    ax.set_ylabel('Hours')
+    ax.set_title(title)
+    ax.grid(True, alpha=0.3)
+    set_commit_sha_xticks(ax, df)
+
+
 def generate_trend_graph(
     short_df: pd.DataFrame,
     long_df: pd.DataFrame,
-    output_path: Path
+    output_path: Path,
+    since: Optional[pd.Timestamp] = None
 ) -> None:
     """Generate simple performance trend graph."""
     _, (ax1, ax2) = plt.subplots(2, 1, figsize=(12, 6))
 
-    # Short benchmarks
-    if len(short_df) >= 7:
-        smoothed = uniform_filter1d(short_df['Hours'].values, size=7)
-        ax1.plot(range(len(short_df)), smoothed, 'b-', linewidth=2)
-
-    ax1.set_ylabel('Hours')
-    ax1.set_title('Short Benchmark (24h run) - lower is better')
-    ax1.grid(True, alpha=0.3)
-    set_commit_sha_xticks(ax1, short_df)
-
-    # Long benchmarks
-    if len(long_df) >= 3:
-        smoothed = uniform_filter1d(long_df['Hours'].values, size=3)
-        ax2.plot(range(len(long_df)), smoothed, 'g-', linewidth=2)
-
-    ax2.set_ylabel('Hours')
-    ax2.set_title('Long Benchmark (1 week run) - lower is better')
-    ax2.grid(True, alpha=0.3)
-    set_commit_sha_xticks(ax2, long_df)
+    plot_trend(ax1, short_df, since, 7, 'b-',
+               'Short Benchmark (24h run) - lower is better')
+    plot_trend(ax2, long_df, since, 3, 'g-',
+               'Long Benchmark (1 week run) - lower is better')
 
     plt.tight_layout()
     plt.savefig(output_path, dpi=150, bbox_inches='tight')
@@ -108,7 +117,14 @@ def main() -> int:
     print(f"Loaded {len(short_df)} short benchmark entries")
     print(f"Loaded {len(long_df)} long benchmark entries")
 
-    generate_trend_graph(short_df, long_df, assets_dir / 'benchmark-trend.png')
+    generate_trend_graph(short_df, long_df, assets_dir / 'benchmark-trend-full.png')
+
+    # counted from the newest result, the graph only changes when the data does
+    newest = pd.concat([short_df['Date'], long_df['Date']]).max()
+    generate_trend_graph(
+        short_df, long_df, assets_dir / 'benchmark-trend.png',
+        since=newest - pd.DateOffset(months=6)
+    )
 
     print("Done!")
     return 0

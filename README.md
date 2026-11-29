@@ -19,6 +19,8 @@ The [Benchmark scheduler](https://github.com/status-im/nimbus-eth1-benchmarks/ac
 
 ![Benchmark Trend](./assets/benchmark-trend.png)
 
+The last 6 months are shown, [view full history](./assets/benchmark-trend-full.png).
+
 ## Latest 5 Short Benchmarks (24 Hour Run)
 
 [View full history](./short-benchmark-history.csv)
