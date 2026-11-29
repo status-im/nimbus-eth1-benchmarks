@@ -25,22 +25,22 @@ L3 Cache: 16 MiB (1 instance)
 >>> End block number is 21000001
 ==========================
 === Comparison of last two benchmarks ===
-python3 /data/status-im/nimbus-eth1/scripts/block-import-stats.py /data/status-im/nimbus-eth1-benchmarks/short-benchmark/20261128T090659_5653c88e/blocks-import-benchmark.csv /data/status-im/nimbus-eth1-benchmarks/short-benchmark/20261128T165020_5653c88e/blocks-import-benchmark.csv
+python3 /data/status-im/nimbus-eth1/scripts/block-import-stats.py /data/status-im/nimbus-eth1-benchmarks/short-benchmark/20261127T161820_5653c88e/blocks-import-benchmark.csv /data/status-im/nimbus-eth1-benchmarks/short-benchmark/20261128T165020_5653c88e/blocks-import-benchmark.csv
 blocks-import-benchmark.csv vs blocks-import-benchmark.csv
                      bps_x bps_y    tps_x    tps_y time_x time_y   bpsd   tpsd  timed
-[20000001, 20100000] 31.80 31.67 5,182.73 5,161.96 52m24s 52m37s -0.40% -0.40%  0.40%
-(20100001, 20200000] 34.47 34.35 5,657.93 5,638.86 48m21s 48m31s -0.34% -0.34%  0.34%
-(20200001, 20300000] 35.68 35.33 5,769.54 5,712.99 46m43s 47m10s -0.98% -0.98%  0.99%
-(20300001, 20400000] 37.70 37.31 6,004.25 5,942.69 44m12s 44m39s -1.03% -1.03%  1.04%
-(20400001, 20500000] 37.80 38.06 5,828.45 5,867.74  44m5s 43m47s  0.67%  0.67% -0.67%
-(20500001, 20600000] 37.14 37.36 5,651.34 5,685.20 44m52s 44m36s  0.60%  0.60% -0.60%
-(20600001, 20700000] 37.67 37.24 5,781.73 5,716.62 44m14s 44m45s -1.13% -1.13%  1.14%
-(20700001, 20800000] 38.92 39.50 6,175.72 6,267.70 42m49s 42m11s  1.49%  1.49% -1.47%
-(20800001, 20900000] 38.92 38.95 6,241.59 6,246.47 42m49s 42m47s  0.08%  0.08% -0.08%
-(20900001, 21000000] 39.07 38.20 6,411.27 6,269.28 42m39s 43m37s -2.21% -2.21%  2.26%
+[20000001, 20100000] 32.34 31.67 5,269.77 5,161.96 51m32s 52m37s -2.05% -2.05%  2.09%
+(20100001, 20200000] 33.46 34.35 5,493.69 5,638.86 49m48s 48m31s  2.64%  2.64% -2.57%
+(20200001, 20300000] 33.71 35.33 5,451.71 5,712.99 49m26s 47m10s  4.79%  4.79% -4.57%
+(20300001, 20400000] 35.46 37.31 5,648.01 5,942.69 46m59s 44m39s  5.22%  5.22% -4.96%
+(20400001, 20500000] 36.38 38.06 5,609.27 5,867.74 45m48s 43m47s  4.61%  4.61% -4.40%
+(20500001, 20600000] 35.77 37.36 5,443.23 5,685.20 46m35s 44m36s  4.45%  4.45% -4.26%
+(20600001, 20700000] 36.31 37.24 5,572.92 5,716.62 45m54s 44m45s  2.58%  2.58% -2.51%
+(20700001, 20800000] 37.94 39.50 6,020.21 6,267.70 43m55s 42m11s  4.11%  4.11% -3.95%
+(20800001, 20900000] 37.40 38.95 5,997.81 6,246.47 44m33s 42m47s  4.15%  4.15% -3.98%
+(20900001, 21000000] 38.33 38.20 6,290.42 6,269.28 43m28s 43m37s -0.34% -0.34%  0.34%
 
-blocks: 1000000, baseline: 7h33m12s, contender: 7h34m44s
-Time (total): 1m32s, 0.34%
+blocks: 1000000, baseline: 7h48m3s, contender: 7h34m44s
+Time (total): -13m18s, -2.84%
 
 bpsd = blocks per sec diff (+), tpsd = txs per sec diff, timed = time to process diff (-)
 + = more is better, - = less is better
