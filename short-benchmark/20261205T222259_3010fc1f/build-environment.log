@@ -1,0 +1,47 @@
+=== System Information Report ===
+>>> Generated on: Sun Dec  6 05:38:08 AM UTC 2026
+==========================
+>>> CPU Architecture: x86_64
+>>> CPU Byte Order: Little Endian
+>>> CPU Cores: 16
+>>> CPU Model: AMD Ryzen 7 PRO 8700GE w/ Radeon 780M Graphics
+>>> CPU Cache Information:
+L1d Cache: 256 KiB (8 instances)
+L1i Cache: 256 KiB (8 instances)
+L2 Cache: 8 MiB (8 instances)
+L3 Cache: 16 MiB (1 instance)
+>>> RAM Size: 61Gi
+>>> Compiler: gcc (Ubuntu 11.5.0-11ubuntu2) 11.5.0
+>>> Hard Disk Information:
+/dev/md2 : 437G total, 406G free
+/dev/md1 : 989M total, 658M free
+/dev/nvme0n1p1 : 256M total, 245M free
+/dev/nvme2n1 : 1.9T total, 1008G free
+==========================
+=== Nimbus-ETH1 Benchmarking Report ===
+>>> Total time spent in benchmarking (nanoseconds): 25574657076923
+>>> Total time spent in benchmarking (human readable format): 7 hours 6 minutes 14 seconds
+>>> Start block number is 20000001
+>>> End block number is 21000001
+==========================
+=== Comparison of last two benchmarks ===
+python3 /data/status-im/nimbus-eth1/scripts/block-import-stats.py /data/status-im/nimbus-eth1-benchmarks/short-benchmark/20261205T142302_434cf3e6/blocks-import-benchmark.csv /data/status-im/nimbus-eth1-benchmarks/short-benchmark/20261205T222259_3010fc1f/blocks-import-benchmark.csv
+blocks-import-benchmark.csv vs blocks-import-benchmark.csv
+                     bps_x bps_y    tps_x    tps_y time_x time_y   bpsd   tpsd  timed
+[20000001, 20100000] 33.35 33.51 5,434.43 5,460.96 49m58s 49m44s  0.49%  0.49% -0.49%
+(20100001, 20200000] 36.50 36.48 5,991.47 5,989.27 45m39s 45m40s -0.04% -0.04%  0.04%
+(20200001, 20300000] 37.78 37.59 6,109.60 6,078.41  44m6s 44m20s -0.51% -0.51%  0.51%
+(20300001, 20400000] 40.06 40.13 6,380.59 6,390.33 41m35s 41m32s  0.15%  0.15% -0.15%
+(20400001, 20500000] 41.32 40.50 6,370.62 6,244.02 40m20s  41m9s -1.99% -1.99%  2.03%
+(20500001, 20600000] 40.33 39.47 6,137.72 6,006.86 41m19s 42m13s -2.13% -2.13%  2.18%
+(20600001, 20700000] 41.01 40.07 6,294.20 6,150.40 40m38s 41m35s -2.28% -2.28%  2.34%
+(20700001, 20800000] 42.37 42.12 6,722.33 6,683.65 39m20s 39m33s -0.58% -0.58%  0.58%
+(20800001, 20900000] 42.32 41.11 6,786.26 6,592.71 39m22s 40m32s -2.85% -2.85%  2.94%
+(20900001, 21000000] 41.97 41.81 6,886.85 6,860.50 39m42s 39m52s -0.38% -0.38%  0.38%
+
+blocks: 1000000, baseline: 7h2m6s, contender: 7h6m14s
+Time (total): 4m8s, 0.98%
+
+bpsd = blocks per sec diff (+), tpsd = txs per sec diff, timed = time to process diff (-)
++ = more is better, - = less is better
+==========================
