@@ -27,11 +27,11 @@ The last 6 months are shown, [view full history](./assets/benchmark-trend-full.p
 
 | Generated At | Baseline SHA | Contender SHA | Baseline Time | Contender Time | Time Delta |
 |--------------|--------------|---------------|---------------|----------------|------------|
+| 2026-12-25 22:22:52 | [0ec3c525](https://github.com/status-im/nimbus-eth1/commit/0ec3c525) | [0f1e2a0f](https://github.com/status-im/nimbus-eth1/compare/0ec3c525...0f1e2a0f) | 6h49m52s | 7h19m1s | 29m9s, 7.11% |
 | 2026-12-25 14:23:25 | [7816d42f](https://github.com/status-im/nimbus-eth1/commit/7816d42f) | [0ec3c525](https://github.com/status-im/nimbus-eth1/compare/7816d42f...0ec3c525) | 6h52m49s | 6h49m52s | -2m57s, -0.72% |
 | 2026-12-25 06:32:29 | [71752fa9](https://github.com/status-im/nimbus-eth1/commit/71752fa9) | [7816d42f](https://github.com/status-im/nimbus-eth1/compare/71752fa9...7816d42f) | 6h52m20s | 6h52m49s | 29s, 0.12% |
 | 2026-12-24 22:22:52 | [7f07559f](https://github.com/status-im/nimbus-eth1/commit/7f07559f) | [71752fa9](https://github.com/status-im/nimbus-eth1/compare/7f07559f...71752fa9) | 6h53m44s | 6h52m20s | -1m24s, -0.34% |
 | 2026-12-24 14:22:55 | [70575ef0](https://github.com/status-im/nimbus-eth1/commit/70575ef0) | [7f07559f](https://github.com/status-im/nimbus-eth1/compare/70575ef0...7f07559f) | 6h53m4s | 6h53m44s | 40s, 0.16% |
-| 2026-12-24 06:32:58 | [0ccd0218](https://github.com/status-im/nimbus-eth1/commit/0ccd0218) | [70575ef0](https://github.com/status-im/nimbus-eth1/compare/0ccd0218...70575ef0) | 6h53m12s | 6h53m4s | -7s, -0.03% |
 
 ## Latest 5 Long Benchmarks (1 Week Run)
 
@@ -51,6 +51,7 @@ All commits with performance changes greater than 1%, sorted chronologically (mo
 
 | Generated At | Baseline SHA | Contender SHA | Baseline Time | Contender Time | Time Delta |
 |--------------|--------------|---------------|---------------|----------------|------------|
+| 2026-12-25 22:22:52 | [0ec3c525](https://github.com/status-im/nimbus-eth1/commit/0ec3c525) | [0f1e2a0f](https://github.com/status-im/nimbus-eth1/compare/0ec3c525...0f1e2a0f) | 6h49m52s | 7h19m1s | 29m9s, 7.11% |
 | 2026-12-18 06:30:55 | [36a19212](https://github.com/status-im/nimbus-eth1/commit/36a19212) | [61ee072f](https://github.com/status-im/nimbus-eth1/compare/36a19212...61ee072f) | 6h46m51s | 6h56m38s | 9m47s, 2.40% |
 | 2026-12-17 16:23:46 | [05153f98](https://github.com/status-im/nimbus-eth1/commit/05153f98) | [a6ebd0b8](https://github.com/status-im/nimbus-eth1/compare/05153f98...a6ebd0b8) | 6h50m55s | 6h45m20s | -5m34s, -1.36% |
 | 2026-12-17 08:25:20 | [9397a273](https://github.com/status-im/nimbus-eth1/commit/9397a273) | [05153f98](https://github.com/status-im/nimbus-eth1/compare/9397a273...05153f98) | 6h44m26s | 6h50m55s | 6m28s, 1.60% |
