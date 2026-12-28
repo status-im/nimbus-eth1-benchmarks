@@ -27,11 +27,11 @@ The last 6 months are shown, [view full history](./assets/benchmark-trend-full.p
 
 | Generated At | Baseline SHA | Contender SHA | Baseline Time | Contender Time | Time Delta |
 |--------------|--------------|---------------|---------------|----------------|------------|
+| 2026-12-28 06:42:13 | [030e4163](https://github.com/status-im/nimbus-eth1/commit/030e4163) | [0d092078](https://github.com/status-im/nimbus-eth1/compare/030e4163...0d092078) | 7h17m20s | 7h19m36s | 2m15s, 0.52% |
 | 2026-12-27 22:22:44 | [f9943b0c](https://github.com/status-im/nimbus-eth1/commit/f9943b0c) | [030e4163](https://github.com/status-im/nimbus-eth1/compare/f9943b0c...030e4163) | 7h18m14s | 7h17m20s | -53s, -0.20% |
 | 2026-12-27 14:22:45 | [c0c176ac](https://github.com/status-im/nimbus-eth1/commit/c0c176ac) | [f9943b0c](https://github.com/status-im/nimbus-eth1/compare/c0c176ac...f9943b0c) | 7h18m37s | 7h18m14s | -23s, -0.09% |
 | 2026-12-27 06:30:33 | [1d4956d8](https://github.com/status-im/nimbus-eth1/commit/1d4956d8) | [c0c176ac](https://github.com/status-im/nimbus-eth1/compare/1d4956d8...c0c176ac) | 7h20m36s | 7h18m37s | -1m58s, -0.45% |
 | 2026-12-26 22:22:27 | [4bc53ee1](https://github.com/status-im/nimbus-eth1/commit/4bc53ee1) | [1d4956d8](https://github.com/status-im/nimbus-eth1/compare/4bc53ee1...1d4956d8) | 7h17m29s | 7h20m36s | 3m6s, 0.71% |
-| 2026-12-26 14:22:37 | [0f1e2a0f](https://github.com/status-im/nimbus-eth1/commit/0f1e2a0f) | [4bc53ee1](https://github.com/status-im/nimbus-eth1/compare/0f1e2a0f...4bc53ee1) | 7h19m1s | 7h17m29s | -1m32s, -0.35% |
 
 ## Latest 5 Long Benchmarks (1 Week Run)
 
